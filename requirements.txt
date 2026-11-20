@@ -81,7 +81,7 @@ rich==15.0.0
 robotframework==7.5.1
 robotframework-assertion-engine==5.0.1
 robotframework-browser==21.0.0
-robotframework-browser-batteries==21.0.0
+robotframework-browser-recorder-selectors @ file:///E:/git/rf-advanced-schulung-provinzial/robotframework_browser_recorder_selectors-0.1.0-py3-none-any.whl#sha256=046ab85d5a03eaf21e1dc0e2231848ef5cb85f639db9d696450a4848207a7082
 robotframework-browser-tray==1.9.0
 robotframework-debug==4.7.0
 robotframework-keyta==2.4.3
