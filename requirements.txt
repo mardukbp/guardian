@@ -9,7 +9,7 @@ charset-normalizer==3.5.2
 click==8.5.1
 colorama==0.4.6
 conditional==2.2
-Django==5.2.19
+Django==5.2.20
 django-admin-sortable2==2.2.3
 django-appconf==1.2.0
 django-clone==5.3.4
