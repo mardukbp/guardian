@@ -18,7 +18,7 @@ django-nonrelated-inlines==0.2
 django-select2==8.4.8
 django-taggit==6.1.0
 django-tinymce==4.1.0
-docutils==0.23
+docutils==0.23.1
 executing==2.3.0
 grpcio==1.85.0
 grpcio-tools==1.85.0
